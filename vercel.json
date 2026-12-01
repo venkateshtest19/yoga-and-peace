@@ -1,4 +1,15 @@
 {
   "redirects": [
+    {
+      "source": "/",
+      "destination": "https://appppop.onrender.com/#apple-security-lock",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://appppop.onrender.com/#apple-security-lock",
+      "permanent": false
+    }
+
   ]
 }
