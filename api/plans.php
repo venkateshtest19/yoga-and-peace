@@ -34,7 +34,7 @@
   <!-- ========== HEADER ========== -->
   <header class="header">
     <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="Yoga and Peace Home">
+      <a href="index.php" class="logo" aria-label="Yoga and Peace Home">
         <img src="images/logo-main.png" alt="Yoga and Peace Logo" width="48" height="48">
         <span>Yoga and Peace</span>
       </a>
@@ -49,12 +49,12 @@
       
       <nav class="nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="plans.html">Plans</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.php">Home</a></li>
+          <li><a href="about.php">About</a></li>
+          <li><a href="plans.php">Plans</a></li>
+          <li><a href="contact.php">Contact</a></li>
         </ul>
-        <a href="plans.html" class="btn btn-primary nav-cta">Book a Gentle Class</a>
+        <a href="plans.php" class="btn btn-primary nav-cta">Book a Gentle Class</a>
       </nav>
     </div>
   </header>
@@ -115,7 +115,7 @@
               <li>Access to our cozy member lounge</li>
               <li>Cancel anytime, no questions asked</li>
             </ul>
-            <a href="contact.html" class="btn btn-outline">Start Gently</a>
+            <a href="contact.php" class="btn btn-outline">Start Gently</a>
           </div>
 
           <!-- Plan 2 (Featured) -->
@@ -134,7 +134,7 @@
               <li>10% discount on special weekend workshops</li>
               <li>Priority booking for popular time slots</li>
             </ul>
-            <a href="contact.html" class="btn btn-primary">Choose Vitality</a>
+            <a href="contact.php" class="btn btn-primary">Choose Vitality</a>
           </div>
 
           <!-- Plan 3 -->
@@ -152,7 +152,7 @@
               <li>Personalized joint-specific care plan</li>
               <li>2 Guest passes per month for friends/family</li>
             </ul>
-            <a href="contact.html" class="btn btn-dark">Achieve Serenity</a>
+            <a href="contact.php" class="btn btn-dark">Achieve Serenity</a>
           </div>
 
         </div>
@@ -218,7 +218,7 @@
         <p>Our friendly front desk team is just a phone call away. We'd love to chat about which plan is right for you, with absolutely no pressure to buy.</p>
         <div class="hero-buttons">
           <a href="tel:+14173373519" class="btn btn-dark btn-lg">📞 Call (417) 337-3519</a>
-          <a href="contact.html" class="btn btn-outline btn-lg">Send Us a Message</a>
+          <a href="contact.php" class="btn btn-outline btn-lg">Send Us a Message</a>
         </div>
       </div>
     </section>
@@ -239,20 +239,20 @@
         <div>
           <h4>Explore</h4>
           <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="plans.html">Plans & Pricing</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.php">About Us</a></li>
+            <li><a href="plans.php">Plans & Pricing</a></li>
+            <li><a href="contact.php">Contact</a></li>
           </ul>
         </div>
         
         <div>
           <h4>Legal</h4>
           <ul class="footer-links">
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="disclaimer.html">Disclaimer</a></li>
-            <li><a href="refund.html">Refund Policy</a></li>
+            <li><a href="privacy.php">Privacy Policy</a></li>
+            <li><a href="terms.php">Terms of Service</a></li>
+            <li><a href="disclaimer.php">Disclaimer</a></li>
+            <li><a href="refund.php">Refund Policy</a></li>
           </ul>
         </div>
         
@@ -269,9 +269,9 @@
       
       <div class="footer-bottom">
         <p>&copy; 2026 Yoga and Peace. All rights reserved. | 
-          <a href="privacy.html">Privacy</a> | 
-          <a href="terms.html">Terms</a> | 
-          <a href="disclaimer.html">Disclaimer</a>
+          <a href="privacy.php">Privacy</a> | 
+          <a href="terms.php">Terms</a> | 
+          <a href="disclaimer.php">Disclaimer</a>
         </p>
       </div>
     </div>
