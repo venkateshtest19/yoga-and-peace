@@ -96,7 +96,7 @@
   <!-- ========== HEADER ========== -->
   <header class="header">
     <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="Yoga and Peace Home">
+      <a href="index.php" class="logo" aria-label="Yoga and Peace Home">
         <img src="images/logo-main.png" alt="Yoga and Peace Logo" width="48" height="48">
         <span>Yoga and Peace</span>
       </a>
@@ -111,12 +111,12 @@
       
       <nav class="nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="plans.html">Plans</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.php">Home</a></li>
+          <li><a href="about.php">About</a></li>
+          <li><a href="plans.php">Plans</a></li>
+          <li><a href="contact.php">Contact</a></li>
         </ul>
-        <a href="plans.html" class="btn btn-primary nav-cta">Book a Gentle Class</a>
+        <a href="plans.php" class="btn btn-primary nav-cta">Book a Gentle Class</a>
       </nav>
     </div>
   </header>
@@ -169,8 +169,8 @@
             <h3 style="color: var(--color-charcoal); margin-bottom: 1rem;">In the Meantime...</h3>
             <p style="margin-bottom: 2rem;">Feel free to explore our website to learn more about our studio, our gentle approach, and our membership plans.</p>
             <div class="hero-buttons" style="justify-content: center;">
-              <a href="about.html" class="btn btn-outline btn-lg">Learn About Our Studio</a>
-              <a href="plans.html" class="btn btn-primary btn-lg">View Our Plans</a>
+              <a href="about.php" class="btn btn-outline btn-lg">Learn About Our Studio</a>
+              <a href="plans.php" class="btn btn-primary btn-lg">View Our Plans</a>
             </div>
           </div>
 
@@ -194,20 +194,20 @@
         <div>
           <h4>Explore</h4>
           <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="plans.html">Plans & Pricing</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.php">About Us</a></li>
+            <li><a href="plans.php">Plans & Pricing</a></li>
+            <li><a href="contact.php">Contact</a></li>
           </ul>
         </div>
         
         <div>
           <h4>Legal</h4>
           <ul class="footer-links">
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="disclaimer.html">Disclaimer</a></li>
-            <li><a href="refund.html">Refund Policy</a></li>
+            <li><a href="privacy.php">Privacy Policy</a></li>
+            <li><a href="terms.php">Terms of Service</a></li>
+            <li><a href="disclaimer.php">Disclaimer</a></li>
+            <li><a href="refund.php">Refund Policy</a></li>
           </ul>
         </div>
         
@@ -224,9 +224,9 @@
       
       <div class="footer-bottom">
         <p>&copy; 2026 Yoga and Peace. All rights reserved. | 
-          <a href="privacy.html">Privacy</a> | 
-          <a href="terms.html">Terms</a> | 
-          <a href="disclaimer.html">Disclaimer</a>
+          <a href="privacy.php">Privacy</a> | 
+          <a href="terms.php">Terms</a> | 
+          <a href="disclaimer.php">Disclaimer</a>
         </p>
       </div>
     </div>
