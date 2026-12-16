@@ -50,7 +50,7 @@
       
       <nav class="nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="#">Home</a></li>
+          <li><a href="/">Home</a></li>
           <li><a href="about.php">About</a></li>
           <li><a href="plans.php">Plans</a></li>
           <li><a href="contact.php">Contact</a></li>
