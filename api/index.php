@@ -36,7 +36,7 @@
   <!-- ========== HEADER ========== -->
   <header class="header">
     <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="Yoga and Peace Home">
+      <a href="/" class="logo" aria-label="Yoga and Peace Home">
         <img src="images/logo-main.png" alt="Yoga and Peace Logo" width="48" height="48">
         <span>Yoga and Peace</span>
       </a>
@@ -51,12 +51,12 @@
       
       <nav class="nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="plans.html">Plans</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="about.php">About</a></li>
+          <li><a href="plans.php">Plans</a></li>
+          <li><a href="contact.php">Contact</a></li>
         </ul>
-        <a href="plans.html" class="btn btn-primary nav-cta">Book a Gentle Class</a>
+        <a href="plans.php" class="btn btn-primary nav-cta">Book a Gentle Class</a>
       </nav>
     </div>
   </header>
@@ -68,8 +68,8 @@
         <h1>Find Balance, Strength, and Peace. At Any Age.</h1>
         <p class="lead">Gentle, expert-guided yoga designed specifically for seniors. Improve mobility, reduce stress, and rediscover your vitality in a welcoming, safe community right here in Springfield.</p>
         <div class="hero-buttons">
-          <a href="plans.html" class="btn btn-primary btn-lg">View Our Classes</a>
-          <a href="about.html" class="btn btn-secondary btn-lg">Learn More</a>
+          <a href="plans.php" class="btn btn-primary btn-lg">View Our Classes</a>
+          <a href="about.php" class="btn btn-secondary btn-lg">Learn More</a>
         </div>
       </div>
     </section>
@@ -87,7 +87,7 @@
             <p>Imagine a space where you never feel rushed. A place where the chairs are comfortable, the floors are safe, and the people understand exactly what it means to navigate the unique rhythm of an aging body. That is what we have built for you.</p>
             <p>Founded by certified senior yoga therapists, our studio is a sanctuary built around <strong>your</strong> unique needs. We understand that life brings changes — stiff joints, balance concerns, chronic pain — and we've designed every class to meet you exactly where you are today.</p>
             <p>No flexibility required. No judgment. Just patient, knowledgeable guidance in a warm, supportive environment where every small victory is celebrated.</p>
-            <a href="about.html" class="btn btn-outline">Discover Our Story</a>
+            <a href="about.php" class="btn btn-outline">Discover Our Story</a>
           </div>
         </div>
       </div>
@@ -211,7 +211,7 @@
       <div class="container">
         <h2>Simple, Honest Pricing</h2>
         <p>No hidden fees. No long-term contracts. Just flexible plans designed to fit your lifestyle and budget. Start with a free consultation — no pressure, ever.</p>
-        <a href="plans.html" class="btn btn-primary btn-lg">View All Plans</a>
+        <a href="plans.php" class="btn btn-primary btn-lg">View All Plans</a>
       </div>
     </section>
 
@@ -221,8 +221,8 @@
         <h2>Begin Your Journey Today</h2>
         <p>Take the first step toward a calmer, stronger, more peaceful you. Our friendly team is here to answer any questions and help you find the perfect class.</p>
         <div class="hero-buttons">
-          <a href="contact.html" class="btn btn-dark btn-lg">Get in Touch</a>
-          <a href="plans.html" class="btn btn-outline btn-lg">See Class Schedule</a>
+          <a href="contact.php" class="btn btn-dark btn-lg">Get in Touch</a>
+          <a href="plans.php" class="btn btn-outline btn-lg">See Class Schedule</a>
         </div>
       </div>
     </section>
@@ -243,20 +243,20 @@
         <div>
           <h4>Explore</h4>
           <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="plans.html">Plans & Pricing</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="/">Home</a></li>
+            <li><a href="about.php">About Us</a></li>
+            <li><a href="plans.php">Plans & Pricing</a></li>
+            <li><a href="contact.php">Contact</a></li>
           </ul>
         </div>
         
         <div>
           <h4>Legal</h4>
           <ul class="footer-links">
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="disclaimer.html">Disclaimer</a></li>
-            <li><a href="refund.html">Refund Policy</a></li>
+            <li><a href="privacy.php">Privacy Policy</a></li>
+            <li><a href="terms.php">Terms of Service</a></li>
+            <li><a href="disclaimer.php">Disclaimer</a></li>
+            <li><a href="refund.php">Refund Policy</a></li>
           </ul>
         </div>
         
@@ -273,9 +273,9 @@
       
       <div class="footer-bottom">
         <p>&copy; 2026 Yoga and Peace. All rights reserved. | 
-          <a href="privacy.html">Privacy</a> | 
-          <a href="terms.html">Terms</a> | 
-          <a href="disclaimer.html">Disclaimer</a>
+          <a href="privacy.php">Privacy</a> | 
+          <a href="terms.php">Terms</a> | 
+          <a href="disclaimer.phpl">Disclaimer</a>
         </p>
       </div>
     </div>
