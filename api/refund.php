@@ -29,9 +29,9 @@
 <body>
   <header class="header">
     <div class="container header-inner">
-      <a href="index.html" class="logo"><img src="images/logo-main.png" alt="Yoga and Peace Logo" width="48" height="48"><span>Yoga and Peace</span></a>
+      <a href="index.php" class="logo"><img src="images/logo-main.png" alt="Yoga and Peace Logo" width="48" height="48"><span>Yoga and Peace</span></a>
       <button class="menu-toggle" aria-label="Toggle navigation menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
-      <nav class="nav"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="plans.html">Plans</a></li><li><a href="contact.html">Contact</a></li></ul><a href="plans.html" class="btn btn-primary nav-cta">Book a Gentle Class</a></nav>
+      <nav class="nav"><ul class="nav-list"><li><a href="index.php">Home</a></li><li><a href="about.php">About</a></li><li><a href="plans.php">Plans</a></li><li><a href="contact.php">Contact</a></li></ul><a href="plans.php" class="btn btn-primary nav-cta">Book a Gentle Class</a></nav>
     </div>
   </header>
 
@@ -85,8 +85,8 @@
     <div class="container">
       <div class="footer-grid">
         <div><div class="footer-brand"><img src="images/logo-main.png" alt="Logo" width="40" height="40"><span>Yoga and Peace</span></div><p class="footer-about">Gentle, expert-guided yoga designed specifically for seniors.</p></div>
-        <div><h4>Explore</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="plans.html">Plans & Pricing</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-        <div><h4>Legal</h4><ul class="footer-links"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="refund.html">Refund Policy</a></li></ul></div>
+        <div><h4>Explore</h4><ul class="footer-links"><li><a href="index.php">Home</a></li><li><a href="about.php">About Us</a></li><li><a href="plans.php">Plans & Pricing</a></li><li><a href="contact.php">Contact</a></li></ul></div>
+        <div><h4>Legal</h4><ul class="footer-links"><li><a href="privacy.php">Privacy Policy</a></li><li><a href="terms.php">Terms of Service</a></li><li><a href="disclaimer.php">Disclaimer</a></li><li><a href="refund.php">Refund Policy</a></li></ul></div>
         <div><h4>Reach Us</h4><ul class="footer-links"><li>📍 2378 E Wayland St, Springfield, MO 65804, United States</li><li>📞 <a href="tel:+14173373519">(417) 337-3519</a></li><li>✉️ <a href="mailto:hello@yogaandpeace.com">hello@yogaandpeace.com</a></li><li>🕐 Mon–Sat: 7am – 7pm</li></ul></div>
       </div>
       <div class="footer-bottom"><p>&copy; 2026 Yoga and Peace. All rights reserved.</p></div>
