@@ -171,7 +171,7 @@
         </p>
         <div class="hero-buttons" style="margin-top: 2rem;">
           <a href="tel:+14173373519" class="btn btn-dark btn-lg">📞 Call Us First</a>
-          <a href="about.html" class="btn btn-outline btn-lg">Learn About Our Studio</a>
+          <a href="about.php" class="btn btn-outline btn-lg">Learn About Our Studio</a>
         </div>
       </div>
     </section>
