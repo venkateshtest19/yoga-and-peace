@@ -35,7 +35,7 @@
   <!-- ========== HEADER ========== -->
   <header class="header">
     <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="Yoga and Peace Home">
+      <a href="index.php" class="logo" aria-label="Yoga and Peace Home">
         <img src="images/logo-main.png" alt="Yoga and Peace Logo" width="48" height="48">
         <span>Yoga and Peace</span>
       </a>
@@ -165,8 +165,8 @@
         <h2>Come Say Hello</h2>
         <p>The best way to understand our community is to experience it. Drop by for a free studio tour, or join us for a complimentary introductory class. We'd love to meet you.</p>
         <div class="hero-buttons">
-          <a href="contact.html" class="btn btn-dark btn-lg">Schedule a Visit</a>
-          <a href="plans.html" class="btn btn-outline btn-lg">View Class Plans</a>
+          <a href="contact.php" class="btn btn-dark btn-lg">Schedule a Visit</a>
+          <a href="plans.php" class="btn btn-outline btn-lg">View Class Plans</a>
         </div>
       </div>
     </section>
