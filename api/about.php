@@ -35,7 +35,7 @@
   <!-- ========== HEADER ========== -->
   <header class="header">
     <div class="container header-inner">
-      <a href="index.php" class="logo" aria-label="Yoga and Peace Home">
+      <a href="/" class="logo" aria-label="Yoga and Peace Home">
         <img src="images/logo-main.png" alt="Yoga and Peace Logo" width="48" height="48">
         <span>Yoga and Peace</span>
       </a>
