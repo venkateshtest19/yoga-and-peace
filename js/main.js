@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', function() {
       .then(() => {
         // 6. Success! Clear form and redirect to Thank You page
         contactForm.reset();
-        window.location.href = 'thank-you.html';
+        window.location.href = 'thank-you.php';
       })
       .catch(error => {
         // 7. If it truly fails, show error
